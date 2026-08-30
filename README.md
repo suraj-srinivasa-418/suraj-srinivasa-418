@@ -1,29 +1,25 @@
-# Hello everyone, Suraj here 👋
+# Suraj Srinivasa
 ### Backend Engineer · Systems Programmer · CS @ UNC Charlotte
 
-A dedicated team player that builds backends that scale and are safe, data pipelines that don't break, and the occasional
-ML model that actually generalizes (most of the time anyways). I'm usually at home writing C/C++ or designing
-distributed systems — and I'm always looking to sharpen my skills, broaden my horizons, and search for the next hard problem to solve.
+Hey everyone and welcome to my portfolio and main repo for my projects and demos! I'm Suraj Srinivasa, a student at the University of North Carolina 
+at Charlotte and I specialize in backend API development, game design, quality assurance engineering, and some ML. I am currently still studying parallel programming with ML while also pursuing my passion for game development (primarily technical and system design). 
 
 
 
-
-**⚡ Quick Overview/Facts**
-- 🎓 Computer Science (Bachelor of Science) @ University of North Carolina at Charlotte
+**⚡ General Overview**
+- 🎓 Computer Science (Bachelor of Science) @ University of North Carolina at Charlotte (Graduation: December 2026)
 - 📍 Charlotte, North Carolina
 - 🔍 Seeking Summer and Fall 2026 internships and careers
 - 💡 Concentration: Software Systems & Networking
-- 🧠 Currently: Learning Parallel Programming, ML, and System Design
+-  Currently: Learning Parallel Programming, ML, and System Design
 
 	
 
 **🔧 Specialties/Skillsets**
-- Low-level systems programming in C/C++
+- Low-level systems programming with C/C++ and High-Level Dev. with Python
 - RESTful backend APIs (Node.js, Flask)
-- Data engineering pipelines (Kafka, Spark, Airflow)
+- Game Design (Software: Unity, Unreal Engine, Godot)
 - ML experiments with PyTorch & scikit-learn
-- Cloud infra on AWS + Docker
-
 
 
 
