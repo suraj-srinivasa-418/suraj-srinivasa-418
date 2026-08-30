@@ -1,5 +1,8 @@
 # Suraj Srinivasa
+
 ### Backend Engineer · Systems Programmer · CS @ UNC Charlotte
+
+
 
 Hey everyone and welcome to my portfolio and main repo for my projects and demos! I'm Suraj Srinivasa, a student at the University of North Carolina 
 at Charlotte and I specialize in backend API development, game design, quality assurance engineering, and some ML. I am currently still studying parallel programming with ML while also pursuing my passion for game development (primarily technical and system design). 
@@ -9,9 +12,9 @@ at Charlotte and I specialize in backend API development, game design, quality a
 **⚡ General Overview**
 - 🎓 Computer Science (Bachelor of Science) @ University of North Carolina at Charlotte (Graduation: December 2026)
 - 📍 Charlotte, North Carolina
-- 🔍 Seeking Summer and Fall 2026 internships and careers
+- 🔍 Internship/Contract-to-Hire Position Search Pending
 - 💡 Concentration: Software Systems & Networking
--  Currently: Learning Parallel Programming, ML, and System Design
+- 🧠 Currently learning Parallel Programming, ML, and System Design
 
 	
 
@@ -55,19 +58,19 @@ at Charlotte and I specialize in backend API development, game design, quality a
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-| Project | Stack | What it does |
+| Project | Tech Stack | Purpose |
 |---|---|---|
-|[RESTful Blog API](https://github.com/suraj-srinivasa-418/RESTful-Blog-API)|NodeJs · PrismaORM · PostgreSQL · REST · Express 5| Clean RESTful API with user authentication, access control, and rate limiting|
-| [Credit Fraud Detection](https://github.com/suraj-srinivasa-418/CreditCardFraud_prealphademo) | Python · PCA · sklearn | Full ML pipeline for anomaly detection — supervised + unsupervised |
-| [Node.js Blog API](https://github.com/suraj-srinivasa-418/Blog_API) | Node.js · REST · ESLint | Clean backend API with logging, linting, structured architecture |
-| [Stats Functions CLI](https://github.com/suraj-srinivasa-418/Stats_functions) | C | CLI tool: Z-score, IQR, variance — written in pure C |
-| [Car Emissions Model](https://github.com/suraj-srinivasa-418/Car_Data-Regression_Demo) | PyTorch · Pandas | Data mining + regression pipeline on vehicle emissions data |
+|[RESTful Blog API](https://github.com/suraj-srinivasa-418/RESTful-Blog-API)|NodeJs · PrismaORM · PostgreSQL · REST · Express 5| RESTful API with user authentication, access control, and rate limiting|
+| [Credit Fraud Detection](https://github.com/suraj-srinivasa-418/CreditCardFraud_prealphademo) | Python · PCA · sklearn | Draft ML pipeline for anomaly detection — supervised + unsupervised |
+| [Node.js Blog API](https://github.com/suraj-srinivasa-418/Blog_API) | Node.js · REST · ESLint | Backend API with logging, linting, and structured architecture |
+| [Stats Functions CLI](https://github.com/suraj-srinivasa-418/Stats_functions) | C | CLI Statistics Tool: Z-score, IQR, variance, etc. |
+| [Car Emissions Model](https://github.com/suraj-srinivasa-418/Car_Data-Regression_Demo) | PyTorch · Pandas | Data mining and regression pipeline on vehicle emissions data (Still in dev.)|
 
 ---
 
-## 📬 Let's connect
+## 📬 Contacts
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suraj-srinivasa-74938b398/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:surajsrinivasa418@gmail.com)
