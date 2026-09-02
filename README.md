@@ -9,7 +9,7 @@ at Charlotte and I specialize in backend API development, game design, quality a
 
 
 
-**⚡ General Overview**
+**:file_folder: General Overview**
 - 🎓 Computer Science (Bachelor of Science) @ University of North Carolina at Charlotte (Graduation: December 2026)
 - 📍 Charlotte, North Carolina
 - 🔍 Internship/Contract-to-Hire Position Search Pending
@@ -18,7 +18,7 @@ at Charlotte and I specialize in backend API development, game design, quality a
 
 	
 
-**🔧 Specialties/Skillsets**
+**:computer: Specialties/Skillsets**
 - Low-level systems programming with C/C++ and High-Level Dev. with Python
 - RESTful backend APIs (Node.js, Flask)
 - Game Design (Software: Unity, Unreal Engine, Godot)
@@ -28,7 +28,7 @@ at Charlotte and I specialize in backend API development, game design, quality a
 
 ---
 
-## 🛠 Tech Stack
+## :closed_book: Tech Stack
 
 **Languages**
 
@@ -58,7 +58,7 @@ at Charlotte and I specialize in backend API development, game design, quality a
 
 ---
 
-## 🚀 Projects
+## :orange_book: Projects
 
 | Project | Tech Stack | Purpose |
 |---|---|---|
