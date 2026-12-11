@@ -66,8 +66,8 @@ at Charlotte and I specialize in backend API development, game design, quality a
 | [Credit Fraud Detection](https://github.com/suraj-srinivasa-418/CreditCardFraud_prealphademo) | Python · PCA · sklearn | Draft ML notebook/pipeline for anomaly detection |
 | [Node.js Blog API](https://github.com/suraj-srinivasa-418/Blog_API) | Node.js · REST · ESLint | Backend API with logging, linting, and structured architecture |
 | [Stats Functions CLI](https://github.com/suraj-srinivasa-418/Stats_functions) | C | CLI Statistics Tool: Z-score, IQR, variance, etc. |
-| [Thryoid Cancer Pipeline](https://github.com/suraj-srinivasa-418/IntroML-Thyroid-Cancer-Risk) | PyTorch · Pandas | Full ML pipeline Thyroid Cancer Modeling (Still in dev.)|
-| [Car Emissions Model](https://github.com/suraj-srinivasa-418/Car_Data-Regression_Demo) | PyTorch · Pandas | Data mining and regression pipeline on vehicle emissions data (Still in dev.)|
+| [Thryoid Cancer Pipeline](https://github.com/suraj-srinivasa-418/IntroML-Thyroid-Cancer-Risk) | Sci-Kit Learn · Pandas | Full ML pipeline Thyroid Cancer Modeling (Still in dev.)|
+| [Car Emissions Model](https://github.com/suraj-srinivasa-418/Car_Data-Regression_Demo) | Sci-Kit Learn · Pandas | Data mining and regression pipeline on vehicle emissions data (Still in dev.)|
 
 ---
 
