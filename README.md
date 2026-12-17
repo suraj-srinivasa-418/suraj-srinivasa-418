@@ -10,7 +10,7 @@ at Charlotte and I specialize in backend API development, game design, quality a
 
 
 **:file_folder: General Overview**
-- 🎓 Computer Science (Bachelor of Science) @ University of North Carolina at Charlotte (Graduation: December 2026)
+- 🎓 Computer Science (Bachelor of Science) @ University of North Carolina at Charlotte
 - 📍 Charlotte, North Carolina
 - 🔍 Internship/Contract-to-Hire Position Search Pending
 - 💡 Concentration: Software Systems & Networking
